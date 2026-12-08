@@ -200,7 +200,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Crimson Desert · Updated 2026-12-07 · Shared under the MIT License*
+*Crimson Desert · Updated 2026-12-08 · Shared under the MIT License*
 
 
-Updated 2026-12-07.
+Updated 2026-12-08.
